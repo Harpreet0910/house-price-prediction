@@ -1,2 +1,2 @@
-# house-price-prediction
-A Machine Learning project that predicts house prices using features such as area, number of bedrooms, and bathrooms. Built using Python and libraries like Pandas, NumPy, and Scikit-learn.
+# house_price_prediction_in_California-
+aims to estimate the market value of a house based on its various features. It is treated as a supervised learning regression problem because the target variable
